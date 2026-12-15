@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Valen-Team/.github/main/profile/assets/valen-ecosystem-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Valen-Team/.github/main/profile/assets/valen-ecosystem.svg" alt="The Valen ecosystem: Valen-Decision-1.5 takes text, images and video with questions and returns typed answers (predicate, choice, score, bbox). Around it are the SDKs, agent skill and workflow integrations, the runtimes from the hosted API to vLLM, SGLang, ONNX Runtime, llama.cpp and Ollama, evaluation with JevalKit, and Roller and Awesome-RSI for agents and recursive self-improvement." width="100%" />
+    <img src="https://raw.githubusercontent.com/Valen-Team/.github/main/profile/assets/valen-ecosystem.svg" alt="The Valen ecosystem: Valen-Decision-1.5 takes text, images and video with questions and returns typed answers (predicate, choice, score, bbox). Around it are the SDKs, agent skill and workflow integrations, the runtimes from the hosted API to vLLM, SGLang, ONNX Runtime, llama.cpp and Ollama, evaluation with JevalKit, Roller and Open Skydive for agents, and Awesome-RSI for recursive self-improvement." width="100%" />
   </picture>
 </p>
 
@@ -33,10 +33,11 @@
 
 | Project | What it does |
 | :--- | :--- |
-| **[Valen-Decision](https://github.com/Valen-Team/Valen)** | Multimodal System One decision model, 0.8B to 27B. Text, images and video in; probabilities over your candidates out. [Try it](https://valen-team.github.io/) · [Models](https://huggingface.co/collections/Valen-Team/valen-decision-15) · [Docs](https://valen-team.github.io/docs/valen/) |
+| **[Valen-Decision](https://github.com/Valen-Team/Valen)** | Multimodal System One decision model, 0.8B to 27B. Text, images and video in; probabilities over your candidates out. [Paper](https://arxiv.org/abs/2612.19976) · [HF Paper](https://huggingface.co/papers/2612.19976) · [Try it](https://valen-team.github.io/) · [Models](https://huggingface.co/collections/Valen-Team/valen-decision-15) · [Docs](https://valen-team.github.io/docs/valen/) |
 | **SDKs & integrations** | [Python](https://github.com/Valen-Team/valen-sdk-python), [JavaScript](https://github.com/Valen-Team/valen-sdk-js) and [C++](https://github.com/Valen-Team/valen-sdk-cpp) SDKs, an [agent skill](https://github.com/Valen-Team/skills) for coding agents, and [workflow integrations](https://github.com/Valen-Team/valen-integrations) for n8n, LangChain, Dify and Coze. |
 | **[JevalKit](https://github.com/Valen-Team/JevalKit)** | Evaluation toolkit and [leaderboard](https://huggingface.co/spaces/Valen-Team/JevalKit-Leaderboard) for decision models. |
-| **[Roller](https://github.com/Valen-Team/Roller)** | Agent trajectory collection across models and Harnesses, in disposable Docker containers. |
+| **[Roller](https://github.com/Valen-Team/Roller)** | Agent trajectory collection across models and Harnesses, in disposable Docker containers. [Paper](https://arxiv.org/abs/2611.40591) · [HF Paper](https://huggingface.co/papers/2611.40591) · [Docs](https://valen-team.github.io/roller/) |
+| **[Open Skydive](https://github.com/Valen-Team/open-skydive)** | Interruptible desktop agent with local speech recognition, OCR and visual guidance. [Docs](https://valen-team.github.io/open-skydive/) · [Releases](https://github.com/Valen-Team/open-skydive/releases) |
 | **[Awesome-RSI](https://github.com/Valen-Team/Awesome-RSI)** | Papers, code, benchmarks and models on recursive self-improvement. |
 
 ## The name
