@@ -17,10 +17,12 @@
 </p>
 
 <p align="center">
-  <a href="https://valen-team.github.io/">网站</a> ·
+  <a href="https://valen-team.github.io/zh-Hans/">网站</a> ·
   <a href="https://huggingface.co/spaces/Valen-Team/Valen-API">在线体验</a> ·
-  <a href="https://valen-team.github.io/docs/">文档</a> ·
+  <a href="https://valen-team.github.io/zh-Hans/docs/">文档</a> ·
+  <a href="https://valen-team.github.io/zh-Hans/blogs/">技术博客</a> ·
   <a href="https://valen-team.github.io/zh-Hans/news/">动态</a> ·
+  <a href="https://valen-team.github.io/zh-Hans/release/">发布</a> ·
   <a href="https://huggingface.co/Valen-Team">Hugging Face</a> ·
   <a href="https://huggingface.co/spaces/Valen-Team/JevalKit-Leaderboard">排行榜</a>
 </p>
@@ -36,8 +38,8 @@
 | **[Valen-Decision](https://github.com/Valen-Team/Valen)** | 多模态 System One 决策模型，0.8B 至 27B。输入文本、图像和视频，输出给定候选的概率。[论文](https://arxiv.org/abs/2612.19976) · [HF Paper](https://huggingface.co/papers/2612.19976) · [在线体验](https://valen-team.github.io/zh-Hans/) · [模型](https://huggingface.co/collections/Valen-Team/valen-decision-15) · [文档](https://valen-team.github.io/zh-Hans/docs/valen/) |
 | **SDK 与集成** | [Python](https://github.com/Valen-Team/valen-sdk-python)、[JavaScript](https://github.com/Valen-Team/valen-sdk-js) 和 [C++](https://github.com/Valen-Team/valen-sdk-cpp) SDK，面向编程 Agent 的 [Agent skill](https://github.com/Valen-Team/skills)，以及 n8n、LangChain、Dify 和 Coze 的[工作流集成](https://github.com/Valen-Team/valen-integrations)。 |
 | **[JevalKit](https://github.com/Valen-Team/JevalKit)** | 决策模型评测工具与[排行榜](https://huggingface.co/spaces/Valen-Team/JevalKit-Leaderboard)。 |
-| **[Roller](https://github.com/Valen-Team/Roller/blob/main/README_zh-CN.md)** | 面向多模型、多 Harness 的 Agent 轨迹采集框架，在一次性 Docker 容器中运行。[论文](https://arxiv.org/abs/2611.40591) · [HF Paper](https://huggingface.co/papers/2611.40591) · [文档](https://valen-team.github.io/zh-Hans/roller/) |
-| **[Open Skydive](https://github.com/Valen-Team/open-skydive/blob/main/README.zh-CN.md)** | 支持本地语音识别、OCR 与视觉引导的可打断桌面 Agent。[文档](https://valen-team.github.io/zh-Hans/open-skydive/) · [下载](https://github.com/Valen-Team/open-skydive/releases) |
+| **[Roller](https://github.com/Valen-Team/Roller/blob/main/README_zh-CN.md)** | 面向多模型、多 Harness 的 Agent 轨迹采集框架，支持一次性 Docker 容器与远程沙箱（E2B、Alibaba ROCK）。[论文](https://arxiv.org/abs/2611.40591) · [HF Paper](https://huggingface.co/papers/2611.40591) · [文档](https://valen-team.github.io/zh-Hans/roller/) |
+| **[Open Skydive](https://github.com/Valen-Team/open-skydive/blob/main/README.zh-CN.md)** | 支持本地语音识别、Valen 4B 双脑复核、编程 Agent MCP 接入与实时视觉引导的可打断桌面 Agent。[文档](https://valen-team.github.io/zh-Hans/open-skydive/) · [下载](https://github.com/Valen-Team/open-skydive/releases) |
 | **[Awesome-RSI](https://github.com/Valen-Team/Awesome-RSI/blob/main/README.zh-CN.md)** | 递归自我改进相关的论文、代码、基准与模型合集。 |
 
 ## 名字的由来
