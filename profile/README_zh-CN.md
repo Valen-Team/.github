@@ -1,16 +1,11 @@
-<p align="center">
+<h1 align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Valen-Team/.github/main/profile/assets/valen-ecosystem-zh-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Valen-Team/.github/main/profile/assets/valen-ecosystem-zh.svg" alt="Valen 生态：Valen-Decision-1.5 输入文本、图像、视频与问题，输出 predicate、choice、score、bbox 类型化回答；四周是 SDK、Agent skill 与工作流集成，从托管 API 到 vLLM、SGLang、ONNX Runtime、llama.cpp、Ollama 的运行方式，JevalKit 评测，面向 Agent 的 Roller 与 Open Skydive，以及面向递归自我改进的 Awesome-RSI。" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Valen-Team/.github/main/profile/assets/valen-banner-zh-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Valen-Team/.github/main/profile/assets/valen-banner-zh.svg" width="100%" alt="Valen · 万澜 — 快速决策，持续进化。" />
   </picture>
-</p>
+</h1>
 
-<h1 align="center">Valen · 万澜</h1>
-
-<p align="center">
-  <strong>快速决策，持续进化。</strong><br />
-  快速决策模型 · 递归自我改进（RSI）· Agent 智能体
-</p>
+<p align="center">快速决策模型 · 递归自我改进（RSI）· Agent 智能体</p>
 
 <p align="center">
   <a href="https://github.com/Valen-Team/.github/blob/main/profile/README.md">English</a> · <strong>简体中文</strong>
@@ -29,18 +24,34 @@
 
 ---
 
-**Valen · 万澜**是一个开源组织，关注**快速决策模型**、**递归自我改进**（RSI）与 **Agent 智能体**：模型快速做出决策，Agent 依据决策行动，RSI 方法把经验转化为改进。
+**Valen Team（万澜）** 的开源项目涵盖快速决策模型、桌面智能体，以及将智能体轨迹转化为训练数据的工具。
 
 ## 开源项目
 
-| 项目 | 简介 |
-| :--- | :--- |
-| **[Valen-Decision](https://github.com/Valen-Team/Valen)** | 多模态 System One 决策模型，0.8B 至 27B。输入文本、图像和视频，输出给定候选的概率。[论文](https://arxiv.org/abs/2612.19976) · [HF Paper](https://huggingface.co/papers/2612.19976) · [在线体验](https://valen-team.github.io/zh-Hans/) · [模型](https://huggingface.co/collections/Valen-Team/valen-decision-15) · [文档](https://valen-team.github.io/zh-Hans/docs/valen/) |
-| **SDK 与集成** | [Python](https://github.com/Valen-Team/valen-sdk-python)、[JavaScript](https://github.com/Valen-Team/valen-sdk-js) 和 [C++](https://github.com/Valen-Team/valen-sdk-cpp) SDK，面向编程 Agent 的 [Agent skill](https://github.com/Valen-Team/skills)，以及 n8n、LangChain、Dify 和 Coze 的[工作流集成](https://github.com/Valen-Team/valen-integrations)。 |
-| **[JevalKit](https://github.com/Valen-Team/JevalKit)** | 决策模型评测工具与[排行榜](https://huggingface.co/spaces/Valen-Team/JevalKit-Leaderboard)。 |
-| **[Roller](https://github.com/Valen-Team/Roller/blob/main/README_zh-CN.md)** | 面向多模型、多 Harness 的 Agent 轨迹采集框架，支持一次性 Docker 容器与远程沙箱（E2B、Alibaba ROCK）。[论文](https://arxiv.org/abs/2611.40591) · [HF Paper](https://huggingface.co/papers/2611.40591) · [文档](https://valen-team.github.io/zh-Hans/roller/) |
-| **[Open Skydive](https://github.com/Valen-Team/open-skydive/blob/main/README.zh-CN.md)** | 支持本地语音识别、Valen 4B 双脑复核、编程 Agent MCP 接入与实时视觉引导的可打断桌面 Agent。[文档](https://valen-team.github.io/zh-Hans/open-skydive/) · [下载](https://github.com/Valen-Team/open-skydive/releases) |
-| **[Awesome-RSI](https://github.com/Valen-Team/Awesome-RSI/blob/main/README.zh-CN.md)** | 递归自我改进相关的论文、代码、基准与模型合集。 |
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Valen-Team/Valen/blob/main/README_zh.md"><img src="https://raw.githubusercontent.com/Valen-Team/.github/main/profile/assets/project-valen.svg" alt="Valen-Decision" width="304" /></a>
+      <h3><a href="https://github.com/Valen-Team/Valen/blob/main/README_zh.md">Valen-Decision</a></h3>
+      输入文本、图像或视频，一次推理即可为选项打分、定位目标。
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Valen-Team/Roller/blob/main/README_zh-CN.md"><img src="https://raw.githubusercontent.com/Valen-Team/.github/main/profile/assets/project-roller.svg" alt="Roller" width="304" /></a>
+      <h3><a href="https://github.com/Valen-Team/Roller/blob/main/README_zh-CN.md">Roller</a></h3>
+      运行智能体或导入会话，评估任务表现，导出训练数据。
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Valen-Team/open-skydive/blob/main/README.zh-CN.md"><img src="https://raw.githubusercontent.com/Valen-Team/.github/main/profile/assets/project-skydive.svg" alt="Open Skydive" width="304" /></a>
+      <h3><a href="https://github.com/Valen-Team/open-skydive/blob/main/README.zh-CN.md">Open Skydive</a></h3>
+      用语音或文字操作桌面应用。关键步骤由你确认，随时可接管。
+    </td>
+  </tr>
+  <tr>
+    <td><a href="https://huggingface.co/spaces/Valen-Team/Valen-API">体验</a> · <a href="https://huggingface.co/collections/Valen-Team/valen-decision-15">模型</a> · <a href="https://arxiv.org/abs/2612.19976">论文</a></td>
+    <td><a href="https://valen-team.github.io/zh-Hans/roller/">文档</a> · <a href="https://arxiv.org/abs/2611.40591">论文</a></td>
+    <td><a href="https://github.com/Valen-Team/open-skydive/releases">下载</a> · <a href="https://valen-team.github.io/zh-Hans/open-skydive/">文档</a></td>
+  </tr>
+</table>
 
 ## 名字的由来
 

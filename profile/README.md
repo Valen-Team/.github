@@ -1,16 +1,11 @@
-<p align="center">
+<h1 align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Valen-Team/.github/main/profile/assets/valen-ecosystem-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Valen-Team/.github/main/profile/assets/valen-ecosystem.svg" alt="The Valen ecosystem: Valen-Decision-1.5 takes text, images and video with questions and returns typed answers (predicate, choice, score, bbox). Around it are the SDKs, agent skill and workflow integrations, the runtimes from the hosted API to vLLM, SGLang, ONNX Runtime, llama.cpp and Ollama, evaluation with JevalKit, Roller and Open Skydive for agents, and Awesome-RSI for recursive self-improvement." width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Valen-Team/.github/main/profile/assets/valen-banner-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Valen-Team/.github/main/profile/assets/valen-banner.svg" width="100%" alt="Valen · 万澜 — Fast Decisions. Continuous Evolution." />
   </picture>
-</p>
+</h1>
 
-<h1 align="center">Valen · 万澜</h1>
-
-<p align="center">
-  <strong>Fast Decisions. Continuous Evolution.</strong><br />
-  Fast decision models · Recursive self-improvement (RSI) · Agents
-</p>
+<p align="center">Fast decision models · Recursive self-improvement (RSI) · Agents</p>
 
 <p align="center">
   <strong>English</strong> · <a href="https://github.com/Valen-Team/.github/blob/main/profile/README_zh-CN.md">简体中文</a>
@@ -29,18 +24,34 @@
 
 ---
 
-**Valen** is an open-source organization working on **fast decision models**, **recursive self-improvement (RSI)** and **agents**: models that decide quickly, agents that act on those decisions, and methods that turn experience into improvement.
+**Valen Team** builds fast decision models, desktop agents, and open-source tools for turning agent runs into training data.
 
 ## Projects
 
-| Project | What it does |
-| :--- | :--- |
-| **[Valen-Decision](https://github.com/Valen-Team/Valen)** | Multimodal System One decision model, 0.8B to 27B. Text, images and video in; probabilities over your candidates out. [Paper](https://arxiv.org/abs/2612.19976) · [HF Paper](https://huggingface.co/papers/2612.19976) · [Try it](https://valen-team.github.io/) · [Models](https://huggingface.co/collections/Valen-Team/valen-decision-15) · [Docs](https://valen-team.github.io/docs/valen/) |
-| **SDKs & integrations** | [Python](https://github.com/Valen-Team/valen-sdk-python), [JavaScript](https://github.com/Valen-Team/valen-sdk-js) and [C++](https://github.com/Valen-Team/valen-sdk-cpp) SDKs, an [agent skill](https://github.com/Valen-Team/skills) for coding agents, and [workflow integrations](https://github.com/Valen-Team/valen-integrations) for n8n, LangChain, Dify and Coze. |
-| **[JevalKit](https://github.com/Valen-Team/JevalKit)** | Evaluation toolkit and [leaderboard](https://huggingface.co/spaces/Valen-Team/JevalKit-Leaderboard) for decision models. |
-| **[Roller](https://github.com/Valen-Team/Roller)** | Agent trajectory collection across models and Harnesses, in disposable Docker containers or remote sandboxes (E2B, Alibaba ROCK). [Paper](https://arxiv.org/abs/2611.40591) · [HF Paper](https://huggingface.co/papers/2611.40591) · [Docs](https://valen-team.github.io/roller/) |
-| **[Open Skydive](https://github.com/Valen-Team/open-skydive)** | Interruptible desktop agent with local speech recognition, Valen 4B dual-brain checks, MCP for coding agents, and live visual guidance. [Docs](https://valen-team.github.io/open-skydive/) · [Releases](https://github.com/Valen-Team/open-skydive/releases) |
-| **[Awesome-RSI](https://github.com/Valen-Team/Awesome-RSI)** | Papers, code, benchmarks and models on recursive self-improvement. |
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Valen-Team/Valen"><img src="https://raw.githubusercontent.com/Valen-Team/.github/main/profile/assets/project-valen.svg" alt="Valen-Decision" width="304" /></a>
+      <h3><a href="https://github.com/Valen-Team/Valen">Valen-Decision</a></h3>
+      Score options from text, images, or video and pinpoint visual targets.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Valen-Team/Roller"><img src="https://raw.githubusercontent.com/Valen-Team/.github/main/profile/assets/project-roller.svg" alt="Roller" width="304" /></a>
+      <h3><a href="https://github.com/Valen-Team/Roller">Roller</a></h3>
+      Run agents or import sessions, score the results, and export training data.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Valen-Team/open-skydive"><img src="https://raw.githubusercontent.com/Valen-Team/.github/main/profile/assets/project-skydive.svg" alt="Open Skydive" width="304" /></a>
+      <h3><a href="https://github.com/Valen-Team/open-skydive">Open Skydive</a></h3>
+      Control desktop apps by voice or text and take over at any time.
+    </td>
+  </tr>
+  <tr>
+    <td><a href="https://huggingface.co/spaces/Valen-Team/Valen-API">Try it</a> · <a href="https://huggingface.co/collections/Valen-Team/valen-decision-15">Models</a> · <a href="https://arxiv.org/abs/2612.19976">Paper</a></td>
+    <td><a href="https://valen-team.github.io/roller/">Docs</a> · <a href="https://arxiv.org/abs/2611.40591">Paper</a></td>
+    <td><a href="https://github.com/Valen-Team/open-skydive/releases">Download</a> · <a href="https://valen-team.github.io/open-skydive/">Docs</a></td>
+  </tr>
+</table>
 
 ## The name
 

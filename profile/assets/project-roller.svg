@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="304" height="112" viewBox="0 0 304 112">
+  <style>
+    .paper { fill: #eeedff }
+    @media (prefers-color-scheme: dark) {
+      .paper { fill: #292453 }
+      .back { opacity: .94 }
+    }
+  </style>
+  <defs>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r=".9" fill="#8c8ce5" opacity=".4"/>
+    </pattern>
+  </defs>
+  <rect class="paper" width="304" height="112" rx="13"/>
+  <rect width="304" height="112" rx="13" fill="url(#dots)"/>
+  <circle class="back" cx="62" cy="56" r="43" fill="white" opacity=".8"/>
+  <path d="M97 53Q115 45 120 62T144 76" stroke="#8c8ce5" stroke-width="2" stroke-dasharray="3 5" fill="none" stroke-linecap="round"/>
+  <path d="M112 24h10m-5-5v10m-2 58h6m-3-3v6" stroke="#8c8ce5" stroke-width="2" stroke-linecap="round"/>
+  <g transform="translate(26 19) scale(.735)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#29229d" d="M5 52C8 6 61-7 83 20Q96 36 75 46C90 10 30 2 5 52ZM9 57C12 105 78 118 95 55C69 98 16 94 20 48Z"/>
+    <path fill="#02c6b1" d="M17 77C-13 43 48 4 77 21C46 15 13 43 17 77ZM28 77C47 98 79 71 91 54L95 59L99 40L81 48L87 51Q58 88 28 77Z"/>
+    <path d="M29 70Q58 68 75 41" stroke="#02c6b1" stroke-width="2.8"/>
+    <g fill="#02c6b1" stroke="#29229d" stroke-width="2.8">
+      <circle cx="30" cy="69" r="4.6"/><circle cx="52" cy="60" r="6.2"/><circle cx="73" cy="42" r="8"/>
+    </g>
+  </g>
+  <g transform="translate(144 17)" stroke-width="1.6">
+    <path d="M0 59C23 59 26 13 48 13H80" fill="none" stroke="#685ee6" stroke-width="2.5"/>
+    <path d="M0 59H65" fill="none" stroke="#635ed8" stroke-dasharray="3 4"/>
+    <g stroke="#5149c2" fill="#fff">
+      <circle cy="59" r="6"/><circle cx="24" cy="35" r="6"/><circle cx="48" cy="13" r="6"/>
+    </g>
+    <g transform="translate(64 8)">
+      <rect x="14" y="12" width="59" height="57" rx="7" fill="#c5f2ef" stroke="#78cfcd"/>
+      <rect x="7" y="6" width="59" height="57" rx="7" fill="#d1d6ff" stroke="#9995ed"/>
+      <rect width="59" height="57" rx="7" fill="#fff" stroke="#968fe1"/>
+      <path d="M12 14h15m7 0h13M12 24h30m-30 10h7m7 0h9M12 44h16" stroke="#6a64dd" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="57" cy="52" r="15" stroke="white" stroke-width="2.5" fill="#00b49e"/>
+      <path d="m50 52 5 5 9-10" fill="none" stroke="white" stroke-linecap="round" stroke-width="3"/>
+    </g>
+  </g>
+</svg>
