@@ -40,6 +40,23 @@ const issuesQuery = `query($name: String!, $endCursor: String) {
   }
 }`
 
+const stargazersQuery = `query($name: String!, $endCursor: String) {
+  repository(owner: "Valen-Team", name: $name) {
+    stargazers(first: 100, after: $endCursor) {
+      edges { starredAt }
+      pageInfo { hasNextPage endCursor }
+    }
+  }
+}`
+
+const releasesQuery = `query($name: String!) {
+  repository(owner: "Valen-Team", name: $name) {
+    releases(first: 30, orderBy: { field: CREATED_AT, direction: DESC }) {
+      nodes { tagName isDraft isPrerelease publishedAt }
+    }
+  }
+}`
+
 async function readJsonOr(fileUrl, fallback) {
   try {
     return JSON.parse(await readFile(fileUrl, 'utf8'))
@@ -87,14 +104,20 @@ const currentCounts = {
   ...Object.fromEntries(FEATURED_REPOS.map(name => [name, repoStars[name] ?? 0])),
 }
 
+function fetchStarTimestamps(name) {
+  return pages('graphql', '-f', 'query=' + stargazersQuery, '-f', 'name=' + name)
+    .flatMap(page => page.data.repository.stargazers.edges)
+    .map(edge => edge?.starredAt)
+    .filter(Boolean)
+}
+
 const backfills = {}
 const needTotalBackfill = forceBackfill || !previousStars?.series?.total || Object.keys(previousStars.series.total).length < 2
 if (needTotalBackfill) {
   const allTimestamps = []
   for (const { name, stargazers_count } of repos) {
     if (!stargazers_count) continue
-    const events = pages('-H', 'Accept: application/vnd.github.star+json', `repos/Valen-Team/${name}/stargazers?per_page=100`).flat()
-    const timestamps = events.map(e => e?.starred_at).filter(Boolean)
+    const timestamps = fetchStarTimestamps(name)
     allTimestamps.push(...timestamps)
     if (FEATURED_REPOS.includes(name)) backfills[name] = dailyFromTimestamps(timestamps)
   }
@@ -102,18 +125,18 @@ if (needTotalBackfill) {
 } else {
   for (const name of FEATURED_REPOS) {
     if (!previousStars?.series?.[name] || Object.keys(previousStars.series[name]).length < 2) {
-      const events = pages('-H', 'Accept: application/vnd.github.star+json', `repos/Valen-Team/${name}/stargazers?per_page=100`).flat()
-      backfills[name] = dailyFromTimestamps(events.map(e => e?.starred_at).filter(Boolean))
+      backfills[name] = dailyFromTimestamps(fetchStarTimestamps(name))
     }
   }
 }
 
 const releases = {}
 for (const name of FEATURED_REPOS) {
-  const list = gh(`repos/Valen-Team/${name}/releases?per_page=30`)
-  releases[name] = (Array.isArray(list) ? list : [])
-    .filter(rel => !rel.draft && !rel.prerelease && rel.published_at)
-    .map(rel => ({ tag: rel.tag_name, date: rel.published_at.slice(0, 10) }))
+  const res = gh('graphql', '-f', 'query=' + releasesQuery, '-f', 'name=' + name)
+  const list = res?.data?.repository?.releases?.nodes ?? []
+  releases[name] = list
+    .filter(rel => !rel.isDraft && !rel.isPrerelease && rel.publishedAt)
+    .map(rel => ({ tag: rel.tagName, date: rel.publishedAt.slice(0, 10) }))
     .sort((a, b) => a.date.localeCompare(b.date))
 }
 
