@@ -1,9 +1,9 @@
 # [Valen Team](https://github.com/Valen-Team) · Contributors / 贡献者
 
-69 people across 13 public repositories. Each GitHub account appears once.
+70 people across 13 public repositories. Each GitHub account appears once.
 We include GitHub contributors, authors of PRs merged into each default branch and project credits.
 
-13 个公开仓库共有 69 位贡献者。统计 GitHub 贡献者、合入各仓库默认分支的 PR 作者及项目署名，每个账号只计一次。
+13 个公开仓库共有 70 位贡献者。统计 GitHub 贡献者、合入各仓库默认分支的 PR 作者及项目署名，每个账号只计一次。
 
 | Contributor / 贡献者 | Repositories / 参与的仓库 |
 | --- | --- |
@@ -35,6 +35,7 @@ We include GitHub contributors, authors of PRs merged into each default branch a
 | [@djl11](https://github.com/djl11) | [Awesome-RSI](https://github.com/Valen-Team/Awesome-RSI) |
 | [@Dodojordi](https://github.com/Dodojordi) | [Roller](https://github.com/Valen-Team/Roller) |
 | [@DX39062](https://github.com/DX39062) | [Roller](https://github.com/Valen-Team/Roller) |
+| [@Echolonius](https://github.com/Echolonius) | [open-skydive](https://github.com/Valen-Team/open-skydive) |
 | [@fazal-bhinder](https://github.com/fazal-bhinder) | [open-skydive](https://github.com/Valen-Team/open-skydive) |
 | [@FreeCodeBaby](https://github.com/FreeCodeBaby) | [open-skydive](https://github.com/Valen-Team/open-skydive) |
 | [@Gamedirection](https://github.com/Gamedirection) | [open-skydive](https://github.com/Valen-Team/open-skydive) |
