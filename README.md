@@ -77,7 +77,7 @@
 | [@raysun0501](https://github.com/raysun0501) | Code | [open-skydive](https://github.com/Valen-Team/open-skydive) |
 | [@s1reyash](https://github.com/s1reyash) | Code | [Roller](https://github.com/Valen-Team/Roller) |
 | [@shim0114](https://github.com/shim0114) | Code | [Awesome-RSI](https://github.com/Valen-Team/Awesome-RSI) |
-| [@SVolsa](https://github.com/SVolsa) | Code | [open-skydive](https://github.com/Valen-Team/open-skydive) |
+| [@SVolsa](https://github.com/SVolsa) | Code · Community | [open-skydive](https://github.com/Valen-Team/open-skydive) |
 | [@taoszhang](https://github.com/taoszhang) | Code · Community | [JevalKit](https://github.com/Valen-Team/JevalKit) |
 | [@Tomsawyerhu](https://github.com/Tomsawyerhu) | Code | [Awesome-RSI](https://github.com/Valen-Team/Awesome-RSI) |
 | [@Torch4084](https://github.com/Torch4084) | Code | [open-skydive](https://github.com/Valen-Team/open-skydive) |
