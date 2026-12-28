@@ -105,10 +105,15 @@ const currentCounts = {
 }
 
 function fetchStarTimestamps(name) {
-  return pages('graphql', '-f', 'query=' + stargazersQuery, '-f', 'name=' + name)
-    .flatMap(page => page.data.repository.stargazers.edges)
-    .map(edge => edge?.starredAt)
-    .filter(Boolean)
+  try {
+    return pages('graphql', '-f', 'query=' + stargazersQuery, '-f', 'name=' + name)
+      .flatMap(page => page.data.repository.stargazers.edges)
+      .map(edge => edge?.starredAt)
+      .filter(Boolean)
+  } catch (error) {
+    console.warn(`Skipping stargazer backfill for ${name}: ${error.message.split('\n')[0]}`)
+    return []
+  }
 }
 
 const backfills = {}
@@ -132,12 +137,16 @@ if (needTotalBackfill) {
 
 const releases = {}
 for (const name of FEATURED_REPOS) {
-  const res = gh('graphql', '-f', 'query=' + releasesQuery, '-f', 'name=' + name)
-  const list = res?.data?.repository?.releases?.nodes ?? []
-  releases[name] = list
-    .filter(rel => !rel.isDraft && !rel.isPrerelease && rel.publishedAt)
-    .map(rel => ({ tag: rel.tagName, date: rel.publishedAt.slice(0, 10) }))
-    .sort((a, b) => a.date.localeCompare(b.date))
+  try {
+    const res = gh('graphql', '-f', 'query=' + releasesQuery, '-f', 'name=' + name)
+    const list = res?.data?.repository?.releases?.nodes ?? []
+    releases[name] = list
+      .filter(rel => !rel.isDraft && !rel.isPrerelease && rel.publishedAt)
+      .map(rel => ({ tag: rel.tagName, date: rel.publishedAt.slice(0, 10) }))
+      .sort((a, b) => a.date.localeCompare(b.date))
+  } catch {
+    releases[name] = previousStars?.releases?.[name] ?? []
+  }
 }
 
 const history = mergeStarHistory(previousStars, currentCounts, backfills, releases, today)
