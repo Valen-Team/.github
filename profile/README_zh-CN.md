@@ -22,6 +22,12 @@
   <a href="https://huggingface.co/spaces/Valen-Team/JevalKit-Leaderboard">排行榜</a>
 </p>
 
+<div align="center">
+
+🚀 **[Follow Valen-Team](https://github.com/Valen-Team)**
+
+</div>
+
 ---
 
 **Valen Team（万澜）** 的开源项目涵盖快速决策模型、桌面智能体，以及将智能体轨迹转化为训练数据的工具。

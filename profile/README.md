@@ -22,6 +22,12 @@
   <a href="https://huggingface.co/spaces/Valen-Team/JevalKit-Leaderboard">Leaderboard</a>
 </p>
 
+<div align="center">
+
+🚀 **[Follow Valen-Team](https://github.com/Valen-Team)**
+
+</div>
+
 ---
 
 **Valen Team** builds fast decision models, desktop agents, and open-source tools for turning agent runs into training data.
