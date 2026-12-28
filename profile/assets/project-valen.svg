@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="304" height="112" viewBox="0 0 304 112">
+  <style>
+    .paper { fill: #e6efff }
+    @media (prefers-color-scheme: dark) {
+      .paper { fill: #152b54 }
+      .back { opacity: .94 }
+    }
+  </style>
+  <defs>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r=".9" fill="#749fec" opacity=".4"/>
+    </pattern>
+  </defs>
+  <rect class="paper" width="304" height="112" rx="13"/>
+  <rect width="304" height="112" rx="13" fill="url(#dots)"/>
+  <circle class="back" cx="62" cy="56" r="43" fill="white" opacity=".8"/>
+  <path d="M96 49C123 37 119 78 148 65" stroke="#749fec" stroke-width="2" stroke-dasharray="3 5" fill="none" stroke-linecap="round"/>
+  <path d="M112 24h10m-5-5v10m-2 58h6m-3-3v6" stroke="#749fec" stroke-width="2" stroke-linecap="round"/>
+  <g transform="translate(21 16) scale(.8)">
+    <path fill="#0965f5" d="M2 26C30 21 37 30 49 56L55 64C66 40 77 47 96 27C87 44 76 52 64 78Q51 101 38 79C22 50 18 33 2 26Z"/>
+    <path fill="#18b5fb" d="M55 57C65 18 84 31 99 12C93 38 69 27 55 57Z"/>
+    <path fill="#3497ff" d="M58 58C72 33 84 42 95 27C86 50 75 40 58 58Z"/>
+  </g>
+  <g transform="translate(176 16)">
+    <rect x="-3" y="5" width="97" height="70" rx="9" fill="#6190db" opacity=".15"/>
+    <rect width="97" height="70" rx="9" fill="white" stroke="#a2beed" stroke-width="1.4"/>
+    <rect x="7" y="7" width="83" height="56" rx="5" fill="#daeaff"/>
+    <circle cx="66" cy="22" r="7" fill="#ffb14d"/>
+    <path d="M7 48 36 20 77 63H12Q7 63 7 58Z" fill="#91bafa"/>
+    <path d="m30 63 29-29 13 13 8-8 10 10v9q0 5-5 5Z" fill="#467df6"/>
+    <path d="M51 17v-8h8m14 0h8v8m0 10v8h-8m-14 0h-8v-8" fill="none" stroke="#154fc5" stroke-width="2.4" stroke-linecap="round"/>
+    <rect x="-29" y="37" width="63" height="43" rx="7" fill="white" stroke="#aac4f1" stroke-width="1.4"/>
+    <path d="M-18 48H23M-18 58H23M-18 68H23" stroke="#deeaff" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M-18 48H15M-18 58H-5M-18 68H-14" stroke="#2867ed" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+</svg>
