@@ -20,8 +20,8 @@ const themes = {
   },
 }
 const languages = repoCount => ({
-  en: { title: 'Contributors', sub: `Thank you for contributing across our ${repoCount} public repositories.`, count: 'ON GITHUB' },
-  zh: { title: '贡献者', sub: `感谢每一位为万澜 ${repoCount} 个公开仓库贡献代码、文档和测试的朋友。`, count: '位贡献者' },
+  en: { title: 'Contributors', sub: `Thank you for contributing code, docs, feedback, and reproductions across our ${repoCount} public repositories.`, count: 'ON GITHUB' },
+  zh: { title: '贡献者', sub: `感谢每一位为万澜 ${repoCount} 个公开仓库贡献代码、文档、复现与反馈的朋友。`, count: '位贡献者' },
 })
 const sans = "system-ui,-apple-system,'Segoe UI',Arial,'PingFang SC','Microsoft YaHei',sans-serif"
 const mono = "ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace"

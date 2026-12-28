@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write
+  issues: read
   pull-requests: read
 
 concurrency:
@@ -18,7 +19,7 @@ jobs:
   publish:
     if: github.repository == 'Valen-Team/.github' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -49,9 +50,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add -- README.md avatars.json contributors-{en,zh}-{light,dark}.svg
+          git add -- README.md avatars.json star-history.json contributors-{en,zh}-{light,dark}.svg star-history-{en,zh}-{light,dark}.svg
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "Ziyu Liu"
           git config user.email "113190597+Liuziyu77@users.noreply.github.com"
-          git commit -m "Refresh contributor cards and profiles"
+          git commit -m "Refresh contributor and star-history cards"
           git -c credential.helper= -c "credential.https://github.com.helper=!/usr/bin/env gh auth git-credential" push origin HEAD:refs/heads/contributor-cards

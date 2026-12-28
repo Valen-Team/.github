@@ -1,67 +1,152 @@
 import { execFileSync } from 'node:child_process'
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
-import { avatarsFor, collect } from './profiles.mjs'
+import { avatarsFor, collect, sortProfiles } from './profiles.mjs'
 import { renderCards } from './render.mjs'
+import { renderStarCards } from './render-stars.mjs'
+import { dailyFromTimestamps, FEATURED_REPOS, mergeStarHistory, todayUtc } from './stars.mjs'
 
 const output = new URL('../../out/contributor-cards/', import.meta.url)
 const cacheFile = new URL('avatars.json', output)
+const starFile = new URL('star-history.json', output)
+const excludeFile = new URL('exclude.json', import.meta.url)
+
 const gh = (...args) => JSON.parse(execFileSync('gh', ['api', ...args], {
-  encoding: 'utf8', maxBuffer: 16 * 1024 * 1024,
+  encoding: 'utf8', maxBuffer: 32 * 1024 * 1024,
 }))
 const pages = (...args) => gh(...args, '--paginate', '--slurp')
-const query = `query($name: String!, $base: String!, $endCursor: String) {
+
+const pullsQuery = `query($name: String!, $base: String!, $endCursor: String) {
   repository(owner: "Valen-Team", name: $name) {
     visibility
     tools: object(expression: "HEAD:tools/contributors/people.json") { ... on Blob { text } }
     scripts: object(expression: "HEAD:scripts/contributors/people.json") { ... on Blob { text } }
-    pullRequests(first: 100, states: MERGED, baseRefName: $base, after: $endCursor) {
-      nodes { author { __typename login ... on User { databaseId } } }
+    pullRequests(first: 100, states: [OPEN, MERGED], baseRefName: $base, after: $endCursor) {
+      nodes { state author { __typename login ... on User { databaseId } } }
       pageInfo { hasNextPage endCursor }
     }
   }
 }`
 
-const repos = pages('orgs/Valen-Team/repos?type=public&per_page=100').flat()
-  .filter(repo => repo.visibility === 'public' && repo.owner.login === 'Valen-Team')
-const directory = new Map()
-for (const { name, default_branch } of repos) {
-  const results = pages('graphql', '-f', 'query=' + query, '-f', 'name=' + name, '-f', 'base=' + default_branch)
-    .map(page => page.data.repository)
-  if (results.some(repo => repo.visibility !== 'PUBLIC')) throw Error('Repository visibility changed')
-  const contributors = pages(`repos/Valen-Team/${name}/contributors?per_page=100`).flat()
-  const pulls = results.flatMap(repo => repo.pullRequests.nodes)
-  const credits = [results[0].tools, results[0].scripts].flatMap(blob => JSON.parse(blob?.text ?? '[]'))
-  collect(directory, name, contributors, pulls, credits, login => gh('users/' + login))
+const issuesQuery = `query($name: String!, $endCursor: String) {
+  repository(owner: "Valen-Team", name: $name) {
+    issues(first: 100, after: $endCursor) {
+      nodes {
+        stateReason
+        labels(first: 20) { nodes { name } }
+        author { __typename login ... on User { databaseId } }
+      }
+      pageInfo { hasNextPage endCursor }
+    }
+  }
+}`
+
+async function readJsonOr(fileUrl, fallback) {
+  try {
+    return JSON.parse(await readFile(fileUrl, 'utf8'))
+  } catch (error) {
+    if (error.code === 'ENOENT') return fallback
+    throw error
+  }
 }
 
-const profiles = [...directory.values()].sort((a, b) =>
-  b.repos.size - a.repos.size || a.login.localeCompare(b.login, 'en'))
+const exclude = await readJsonOr(excludeFile, [])
+const repos = pages('orgs/Valen-Team/repos?type=public&per_page=100').flat()
+  .filter(repo => repo.visibility === 'public' && repo.owner.login === 'Valen-Team')
+
+const directory = new Map()
+for (const { name, default_branch } of repos) {
+  const prPages = pages('graphql', '-f', 'query=' + pullsQuery, '-f', 'name=' + name, '-f', 'base=' + default_branch)
+    .map(page => page.data.repository)
+  if (prPages.some(repo => repo.visibility !== 'PUBLIC')) throw Error('Repository visibility changed')
+  const issuePages = pages('graphql', '-f', 'query=' + issuesQuery, '-f', 'name=' + name)
+    .map(page => page.data.repository)
+  const contributors = pages(`repos/Valen-Team/${name}/contributors?per_page=100`).flat()
+  const pulls = prPages.flatMap(repo => repo.pullRequests.nodes)
+  const issues = issuePages.flatMap(repo => repo.issues.nodes)
+  const credits = [prPages[0].tools, prPages[0].scripts].flatMap(blob => JSON.parse(blob?.text ?? '[]'))
+  collect(directory, name, contributors, pulls, credits, login => gh('users/' + login), { issues, exclude })
+}
+
+const profiles = sortProfiles(directory)
 const names = profiles.map(person => person.login)
 if (!names.length) throw Error('No contributors found')
+
 await mkdir(output, { recursive: true })
-let cache = {}
-try {
-  cache = JSON.parse(await readFile(cacheFile, 'utf8'))
-} catch (error) {
-  if (error.code !== 'ENOENT') throw error
-}
+const cache = await readJsonOr(cacheFile, {})
 const avatars = await avatarsFor(names, cache, process.argv.includes('--refresh'))
 await renderCards(names, avatars, output, repos.length)
 await writeFile(cacheFile, JSON.stringify(avatars, null, 2) + '\n')
 
-const rows = profiles.map(({ login, repos }) => {
-  const links = [...repos].sort().map(name => `[${name}](https://github.com/Valen-Team/${name})`)
-  return `| [@${login}](https://github.com/${login}) | ${links.join(' · ')} |`
+// Star History (backfill on first run or --backfill-stars; record live counts daily)
+const today = todayUtc()
+const previousStars = await readJsonOr(starFile, null)
+const forceBackfill = process.argv.includes('--backfill-stars')
+const repoStars = Object.fromEntries(repos.map(r => [r.name, r.stargazers_count ?? 0]))
+const currentCounts = {
+  total: repos.reduce((sum, r) => sum + (r.stargazers_count ?? 0), 0),
+  ...Object.fromEntries(FEATURED_REPOS.map(name => [name, repoStars[name] ?? 0])),
+}
+
+const backfills = {}
+const needTotalBackfill = forceBackfill || !previousStars?.series?.total || Object.keys(previousStars.series.total).length < 2
+if (needTotalBackfill) {
+  const allTimestamps = []
+  for (const { name, stargazers_count } of repos) {
+    if (!stargazers_count) continue
+    const events = pages('-H', 'Accept: application/vnd.github.star+json', `repos/Valen-Team/${name}/stargazers?per_page=100`).flat()
+    const timestamps = events.map(e => e?.starred_at).filter(Boolean)
+    allTimestamps.push(...timestamps)
+    if (FEATURED_REPOS.includes(name)) backfills[name] = dailyFromTimestamps(timestamps)
+  }
+  backfills.total = dailyFromTimestamps(allTimestamps)
+} else {
+  for (const name of FEATURED_REPOS) {
+    if (!previousStars?.series?.[name] || Object.keys(previousStars.series[name]).length < 2) {
+      const events = pages('-H', 'Accept: application/vnd.github.star+json', `repos/Valen-Team/${name}/stargazers?per_page=100`).flat()
+      backfills[name] = dailyFromTimestamps(events.map(e => e?.starred_at).filter(Boolean))
+    }
+  }
+}
+
+const releases = {}
+for (const name of FEATURED_REPOS) {
+  const list = gh(`repos/Valen-Team/${name}/releases?per_page=30`)
+  releases[name] = (Array.isArray(list) ? list : [])
+    .filter(rel => !rel.draft && !rel.prerelease && rel.published_at)
+    .map(rel => ({ tag: rel.tag_name, date: rel.published_at.slice(0, 10) }))
+    .sort((a, b) => a.date.localeCompare(b.date))
+}
+
+const history = mergeStarHistory(previousStars, currentCounts, backfills, releases, today)
+await writeFile(starFile, JSON.stringify(history, null, 2) + '\n')
+await renderStarCards(history, output, repos.length)
+
+const codeCount = profiles.filter(p => p.code).length
+const communityOnlyCount = profiles.length - codeCount
+const roleLabel = p => (p.code && p.community ? 'Code · Community' : p.code ? 'Code' : 'Community')
+const rows = profiles.map(person => {
+  const links = [...person.repos].sort().map(name => `[${name}](https://github.com/Valen-Team/${name})`)
+  return `| [@${person.login}](https://github.com/${person.login}) | ${roleLabel(person)} | ${links.join(' · ')} |`
 })
-await writeFile(new URL('README.md', output), `# [Valen Team](https://github.com/Valen-Team) · Contributors / 贡献者
 
-${names.length} people across ${repos.length} public repositories. Each GitHub account appears once.
-We include GitHub contributors, authors of PRs merged into each default branch and project credits.
+await writeFile(new URL('README.md', output), `# [Valen Team](https://github.com/Valen-Team) · Contributors & Star History
 
-${repos.length} 个公开仓库共有 ${names.length} 位贡献者。统计 GitHub 贡献者、合入各仓库默认分支的 PR 作者及项目署名，每个账号只计一次。
+${names.length} contributors (${codeCount} code/PR/credits, ${communityOnlyCount} issue/reproduction feedback) across ${repos.length} public repositories. Each GitHub account appears once.
 
-| Contributor / 贡献者 | Repositories / 参与的仓库 |
-| --- | --- |
+${repos.length} 个公开仓库共有 ${names.length} 位贡献者（其中 ${codeCount} 位代码/PR/署名贡献者，${communityOnlyCount} 位有效 Issue/复现反馈贡献者），每个账号只计一次。
+
+## Star History
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./star-history-en-dark.svg" />
+  <img src="./star-history-en-light.svg" width="1080" alt="Valen Team star history" />
+</picture>
+
+## Contributors
+
+| Contributor / 贡献者 | Role / 类型 | Repositories / 参与的仓库 |
+| --- | --- | --- |
 ${rows.join('\n')}
 `)
-console.log(`Generated four cards for ${names.length} contributors across ${repos.length} public repositories`)
+
+console.log(`Generated cards for ${names.length} contributors (${codeCount} code, ${communityOnlyCount} community) and star history (${currentCounts.total} total stars) across ${repos.length} public repositories`)
