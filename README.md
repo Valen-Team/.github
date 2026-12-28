@@ -1,9 +1,9 @@
 # [Valen Team](https://github.com/Valen-Team) · Contributors / 贡献者
 
-70 people across 13 public repositories. Each GitHub account appears once.
+74 people across 13 public repositories. Each GitHub account appears once.
 We include GitHub contributors, authors of PRs merged into each default branch and project credits.
 
-13 个公开仓库共有 70 位贡献者。统计 GitHub 贡献者、合入各仓库默认分支的 PR 作者及项目署名，每个账号只计一次。
+13 个公开仓库共有 74 位贡献者。统计 GitHub 贡献者、合入各仓库默认分支的 PR 作者及项目署名，每个账号只计一次。
 
 | Contributor / 贡献者 | Repositories / 参与的仓库 |
 | --- | --- |
@@ -47,10 +47,14 @@ We include GitHub contributors, authors of PRs merged into each default branch a
 | [@JayChauhan2](https://github.com/JayChauhan2) | [open-skydive](https://github.com/Valen-Team/open-skydive) |
 | [@jigs1188](https://github.com/jigs1188) | [open-skydive](https://github.com/Valen-Team/open-skydive) |
 | [@jusbenny0](https://github.com/jusbenny0) | [open-skydive](https://github.com/Valen-Team/open-skydive) |
+| [@kathking](https://github.com/kathking) | [open-skydive](https://github.com/Valen-Team/open-skydive) |
+| [@kritagyagour19](https://github.com/kritagyagour19) | [open-skydive](https://github.com/Valen-Team/open-skydive) |
 | [@layneyu](https://github.com/layneyu) | [open-skydive](https://github.com/Valen-Team/open-skydive) |
 | [@lliooly](https://github.com/lliooly) | [open-skydive](https://github.com/Valen-Team/open-skydive) |
 | [@llreda](https://github.com/llreda) | [Roller](https://github.com/Valen-Team/Roller) |
+| [@maxrodes74-dot](https://github.com/maxrodes74-dot) | [open-skydive](https://github.com/Valen-Team/open-skydive) |
 | [@MqLeet](https://github.com/MqLeet) | [Roller](https://github.com/Valen-Team/Roller) |
+| [@musatoktas](https://github.com/musatoktas) | [open-skydive](https://github.com/Valen-Team/open-skydive) |
 | [@n24q02m](https://github.com/n24q02m) | [Valen](https://github.com/Valen-Team/Valen) |
 | [@nabeelbaghoor](https://github.com/nabeelbaghoor) | [open-skydive](https://github.com/Valen-Team/open-skydive) |
 | [@nickhuuu](https://github.com/nickhuuu) | [open-skydive](https://github.com/Valen-Team/open-skydive) |
