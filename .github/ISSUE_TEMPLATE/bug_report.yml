@@ -1,0 +1,35 @@
+name: Bug report / 问题反馈
+description: Report a reproducible bug or unexpected behavior. / 反馈可复现的故障或异常行为。
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report is public. Use sample data and remove API keys, tokens, or private details. For security vulnerabilities, use the repository **Security** tab (**Report a vulnerability**) instead.
+        这里的内容会公开。请使用示例数据并移除密钥、令牌或隐私信息。安全漏洞请通过仓库 **Security** 标签页私下报告。
+  - type: input
+    id: environment
+    attributes:
+      label: Version and environment / 版本与环境
+      description: Package/app version or commit hash, OS, and relevant runtime (Python / Node.js / Docker / GPU). / 请注明版本号或提交哈希、操作系统及相关运行环境。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / 复现步骤
+      description: Minimal command, code snippet, or steps to trigger the issue. / 提供最小复现命令、代码片段或操作步骤。
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual behavior / 预期与实际结果
+      description: What did you expect, and what happened instead? / 你预期看到什么？实际发生了什么？
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or additional context / 日志或补充信息
+      description: Optional. Paste redacted error output or links. / 选填。可提供脱敏后的报错日志或相关链接。

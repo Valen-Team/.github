@@ -1,0 +1,28 @@
+name: Feature request / 功能建议
+description: Propose a new capability, integration, or improvement. / 提出新功能、集成适配或改进建议。
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use sample data and keep private details out of this public issue.
+        请使用示例数据，避免在公开讨论中披露隐私信息。
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case / 场景与问题
+      description: What are you trying to do, and where does the current tool or model fall short? / 你希望完成什么任务，目前卡在哪里？
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior / 期望方案
+      description: Describe the desired API, CLI option, integration, or user-visible result. / 描述期望的接口、命令、集成方式或最终效果。
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or context / 替代方案或补充背景
+      description: Optional. Workarounds you use today or related references. / 选填。当前替代方案或参考链接。

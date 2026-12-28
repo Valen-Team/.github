@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Chat on Discord / 加入 Discord 社区
+    url: https://discord.gg/TcVX8ks7bw
+    about: Ask questions and talk with maintainers and contributors. / 与维护者和社区成员实时交流。
+  - name: WeChat Community / 微信交流群
+    url: https://valen-team.github.io/community/
+    about: Get the latest WeChat group QR code and community links. / 获取最新微信交流群二维码与社区入口。
+  - name: Security Policy / 安全漏洞私下报告
+    url: https://github.com/Valen-Team/.github/blob/main/SECURITY.md
+    about: Report security or privacy vulnerabilities privately via the repository Security tab. / 请通过对应仓库的 Security 标签页私下报告安全漏洞。
