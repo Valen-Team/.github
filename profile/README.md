@@ -47,3 +47,13 @@
 Valen is named after evolutionary biologist **Leigh Van Valen**, who proposed the Red Queen hypothesis: keep adapting while everything around you evolves. Our Chinese name **万澜** (*Wàn Lán*) means countless waves, the wave-shaped **V** in our logo.
 
 Contributions are welcome: open an issue or a pull request in any repository.
+
+<a id="contributors"></a>
+<a href="https://github.com/Valen-Team/.github/tree/contributor-cards">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Valen-Team/.github/contributor-cards/contributors-en-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Valen-Team/.github/contributor-cards/contributors-en-light.svg" width="1080" alt="Contributors across all public Valen Team repositories" />
+  </picture>
+</a>
+
+[View contributor profiles and the repositories they contributed to](https://github.com/Valen-Team/.github/tree/contributor-cards)
