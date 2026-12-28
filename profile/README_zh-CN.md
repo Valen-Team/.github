@@ -47,3 +47,13 @@
 **Valen** 得名于提出红皇后假说的进化生物学家 **Leigh Van Valen**：周围的物种不断进化，生物也必须持续适应。中文名**万澜**（*Wàn Lán*）寓意万千波澜，标志中波浪形的 **V** 由此而来。
 
 欢迎在任意仓库提交 Issue 或 Pull Request。
+
+<a id="contributors"></a>
+<a href="https://github.com/Valen-Team/.github/tree/contributor-cards">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Valen-Team/.github/contributor-cards/contributors-zh-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Valen-Team/.github/contributor-cards/contributors-zh-light.svg" width="1080" alt="万澜所有公开仓库的贡献者" />
+  </picture>
+</a>
+
+[查看贡献者主页和各自参与的仓库](https://github.com/Valen-Team/.github/tree/contributor-cards)
