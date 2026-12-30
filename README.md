@@ -1,8 +1,8 @@
 # [Valen Team](https://github.com/Valen-Team) · Contributors & Star History
 
-96 contributors (76 code/PR/credits, 20 issue/reproduction feedback) across 13 public repositories. Each GitHub account appears once.
+100 contributors (76 code/PR/credits, 24 issue/reproduction feedback) across 13 public repositories. Each GitHub account appears once.
 
-13 个公开仓库共有 96 位贡献者（其中 76 位代码/PR/署名贡献者，20 位有效 Issue/复现反馈贡献者），每个账号只计一次。
+13 个公开仓库共有 100 位贡献者（其中 76 位代码/PR/署名贡献者，24 位有效 Issue/复现反馈贡献者），每个账号只计一次。
 
 ## Star History
 
@@ -58,9 +58,8 @@
 | [@JayChauhan2](https://github.com/JayChauhan2) | Code | [open-skydive](https://github.com/Valen-Team/open-skydive) |
 | [@jigs1188](https://github.com/jigs1188) | Code | [open-skydive](https://github.com/Valen-Team/open-skydive) |
 | [@jusbenny0](https://github.com/jusbenny0) | Code | [open-skydive](https://github.com/Valen-Team/open-skydive) |
-| [@kathking](https://github.com/kathking) | Code | [open-skydive](https://github.com/Valen-Team/open-skydive) |
 | [@kritagyagour19](https://github.com/kritagyagour19) | Code | [open-skydive](https://github.com/Valen-Team/open-skydive) |
-| [@layneyu](https://github.com/layneyu) | Code | [open-skydive](https://github.com/Valen-Team/open-skydive) |
+| [@layneyu](https://github.com/layneyu) | Code · Community | [open-skydive](https://github.com/Valen-Team/open-skydive) |
 | [@lliooly](https://github.com/lliooly) | Code · Community | [open-skydive](https://github.com/Valen-Team/open-skydive) |
 | [@llreda](https://github.com/llreda) | Code | [Roller](https://github.com/Valen-Team/Roller) |
 | [@maxrodes74-dot](https://github.com/maxrodes74-dot) | Code | [open-skydive](https://github.com/Valen-Team/open-skydive) |
@@ -90,17 +89,22 @@
 | [@xjackzenvey](https://github.com/xjackzenvey) | Code | [open-skydive](https://github.com/Valen-Team/open-skydive) |
 | [@yehui-tang](https://github.com/yehui-tang) | Code | [Awesome-RSI](https://github.com/Valen-Team/Awesome-RSI) |
 | [@Yihao-Xu-777](https://github.com/Yihao-Xu-777) | Code · Community | [open-skydive](https://github.com/Valen-Team/open-skydive) |
+| [@yinshaojun001](https://github.com/yinshaojun001) | Code · Community | [Roller](https://github.com/Valen-Team/Roller) |
 | [@yumestk](https://github.com/yumestk) | Code | [open-skydive](https://github.com/Valen-Team/open-skydive) |
 | [@ZiyanZhuang](https://github.com/ZiyanZhuang) | Code · Community | [Roller](https://github.com/Valen-Team/Roller) |
 | [@1296428451](https://github.com/1296428451) | Community | [open-skydive](https://github.com/Valen-Team/open-skydive) |
 | [@BlaCreatesGames](https://github.com/BlaCreatesGames) | Community | [open-skydive](https://github.com/Valen-Team/open-skydive) |
 | [@discipline5040](https://github.com/discipline5040) | Community | [open-skydive](https://github.com/Valen-Team/open-skydive) |
+| [@Evil-Bane](https://github.com/Evil-Bane) | Community | [open-skydive](https://github.com/Valen-Team/open-skydive) |
+| [@felipechaux](https://github.com/felipechaux) | Community | [open-skydive](https://github.com/Valen-Team/open-skydive) |
 | [@HHZalive](https://github.com/HHZalive) | Community | [open-skydive](https://github.com/Valen-Team/open-skydive) |
 | [@imaeshes](https://github.com/imaeshes) | Community | [Valen](https://github.com/Valen-Team/Valen) |
+| [@jimleee](https://github.com/jimleee) | Community | [open-skydive](https://github.com/Valen-Team/open-skydive) |
 | [@John1231983](https://github.com/John1231983) | Community | [Valen](https://github.com/Valen-Team/Valen) |
 | [@jyuuzo0402](https://github.com/jyuuzo0402) | Community | [open-skydive](https://github.com/Valen-Team/open-skydive) |
 | [@Krank41](https://github.com/Krank41) | Community | [Valen](https://github.com/Valen-Team/Valen) |
 | [@Krinz-hub](https://github.com/Krinz-hub) | Community | [open-skydive](https://github.com/Valen-Team/open-skydive) |
+| [@kristoff-ZZH](https://github.com/kristoff-ZZH) | Community | [open-skydive](https://github.com/Valen-Team/open-skydive) |
 | [@ljwps](https://github.com/ljwps) | Community | [Valen](https://github.com/Valen-Team/Valen) |
 | [@MikeSv-git](https://github.com/MikeSv-git) | Community | [Valen](https://github.com/Valen-Team/Valen) |
 | [@MrJev](https://github.com/MrJev) | Community | [Valen](https://github.com/Valen-Team/Valen) |
