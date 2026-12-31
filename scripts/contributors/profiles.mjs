@@ -1,4 +1,4 @@
-// Avatar cache adapted from Valen-Team/open-skydive.
+// Avatar cache adapted from Valen-Team/valen-skydive.
 import { setTimeout as delay } from 'node:timers/promises'
 
 const IGNORED_ISSUE_LABELS = new Set(['spam', 'invalid', 'duplicate', 'wontfix'])

@@ -1,4 +1,4 @@
-// Adapted from Valen-Team/open-skydive for Valen Team.
+// Adapted from Valen-Team/valen-skydive for Valen Team.
 import { writeFile } from 'node:fs/promises'
 
 const width = 1080

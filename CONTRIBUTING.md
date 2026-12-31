@@ -9,7 +9,7 @@ Welcome! This guide applies to both human contributors and coding agents across 
 | Area | Repository |
 | :--- | :--- |
 | Valen-Decision models, training, serving & inference | [Valen-Team/Valen](https://github.com/Valen-Team/Valen/issues) |
-| Open Skydive desktop agent | [Valen-Team/open-skydive](https://github.com/Valen-Team/open-skydive/issues) |
+| Valen Skydive desktop agent | [Valen-Team/valen-skydive](https://github.com/Valen-Team/valen-skydive/issues) |
 | Roller agent trajectory collection & benchmark grading | [Valen-Team/Roller](https://github.com/Valen-Team/Roller/issues) |
 | JevalKit decision model evaluation & leaderboard | [Valen-Team/JevalKit](https://github.com/Valen-Team/JevalKit/issues) |
 | Client SDKs (Python / JS & TS / C++) | [valen-sdk-python](https://github.com/Valen-Team/valen-sdk-python/issues) · [valen-sdk-js](https://github.com/Valen-Team/valen-sdk-js/issues) · [valen-sdk-cpp](https://github.com/Valen-Team/valen-sdk-cpp/issues) |
@@ -50,7 +50,7 @@ Contributions are made under each repository's license (Apache 2.0 unless noted 
 | 方向 | 仓库 |
 | :--- | :--- |
 | Valen-Decision 模型、训练、推理与部署 | [Valen-Team/Valen](https://github.com/Valen-Team/Valen/issues) |
-| Open Skydive 桌面智能体 | [Valen-Team/open-skydive](https://github.com/Valen-Team/open-skydive/issues) |
+| Valen Skydive 桌面智能体 | [Valen-Team/valen-skydive](https://github.com/Valen-Team/valen-skydive/issues) |
 | Roller Agent 轨迹采集与基准评分 | [Valen-Team/Roller](https://github.com/Valen-Team/Roller/issues) |
 | JevalKit 决策模型评测与排行榜 | [Valen-Team/JevalKit](https://github.com/Valen-Team/JevalKit/issues) |
 | 客户端 SDK（Python / JS & TS / C++） | [valen-sdk-python](https://github.com/Valen-Team/valen-sdk-python/issues) · [valen-sdk-js](https://github.com/Valen-Team/valen-sdk-js/issues) · [valen-sdk-cpp](https://github.com/Valen-Team/valen-sdk-cpp/issues) |

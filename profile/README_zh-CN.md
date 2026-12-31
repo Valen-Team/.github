@@ -47,15 +47,15 @@
       运行智能体或导入会话，评估任务表现，导出训练数据。
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/Valen-Team/open-skydive/blob/main/README.zh-CN.md"><img src="https://raw.githubusercontent.com/Valen-Team/.github/main/profile/assets/project-skydive.svg" alt="Open Skydive" width="304" /></a>
-      <h3><a href="https://github.com/Valen-Team/open-skydive/blob/main/README.zh-CN.md">Open Skydive</a></h3>
+      <a href="https://github.com/Valen-Team/valen-skydive/blob/main/README.zh-CN.md"><img src="https://raw.githubusercontent.com/Valen-Team/.github/main/profile/assets/project-skydive.svg" alt="Valen Skydive" width="304" /></a>
+      <h3><a href="https://github.com/Valen-Team/valen-skydive/blob/main/README.zh-CN.md">Valen Skydive</a></h3>
       用语音或文字操作桌面应用。关键步骤由你确认，随时可接管。
     </td>
   </tr>
   <tr>
     <td><a href="https://huggingface.co/spaces/Valen-Team/Valen-API">体验</a> · <a href="https://huggingface.co/collections/Valen-Team/valen-decision-15">模型</a> · <a href="https://arxiv.org/abs/2612.19976">论文</a></td>
     <td><a href="https://valen-team.github.io/zh-Hans/roller/">文档</a> · <a href="https://arxiv.org/abs/2611.40591">论文</a></td>
-    <td><a href="https://github.com/Valen-Team/open-skydive/releases">下载</a> · <a href="https://valen-team.github.io/zh-Hans/open-skydive/">文档</a></td>
+    <td><a href="https://github.com/Valen-Team/valen-skydive/releases">下载</a> · <a href="https://valen-team.github.io/zh-Hans/valen-skydive/">文档</a></td>
   </tr>
 </table>
 

@@ -11,7 +11,7 @@ The [workflow](../../.github/workflows/contributors.yml) discovers all public Va
 
 ## Star History
 
-- First run (or `--backfill-stars`) backfills historical daily cumulative counts from stargazer timestamps across all public repositories, highlighting `Valen`, `open-skydive`, `Roller`, and the organization total.
+- First run (or `--backfill-stars`) backfills historical daily cumulative counts from stargazer timestamps across all public repositories, highlighting `Valen`, `valen-skydive`, `Roller`, and the organization total.
 - Subsequent daily runs preserve historical days and record each day's live `stargazers_count` (reflecting net growth including unstars), plus release milestones for featured repositories.
 
 ## Local run

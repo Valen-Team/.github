@@ -47,15 +47,15 @@
       Run agents or import sessions, score the results, and export training data.
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/Valen-Team/open-skydive"><img src="https://raw.githubusercontent.com/Valen-Team/.github/main/profile/assets/project-skydive.svg" alt="Open Skydive" width="304" /></a>
-      <h3><a href="https://github.com/Valen-Team/open-skydive">Open Skydive</a></h3>
+      <a href="https://github.com/Valen-Team/valen-skydive"><img src="https://raw.githubusercontent.com/Valen-Team/.github/main/profile/assets/project-skydive.svg" alt="Valen Skydive" width="304" /></a>
+      <h3><a href="https://github.com/Valen-Team/valen-skydive">Valen Skydive</a></h3>
       Control desktop apps by voice or text and take over at any time.
     </td>
   </tr>
   <tr>
     <td><a href="https://huggingface.co/spaces/Valen-Team/Valen-API">Try it</a> · <a href="https://huggingface.co/collections/Valen-Team/valen-decision-15">Models</a> · <a href="https://arxiv.org/abs/2612.19976">Paper</a></td>
     <td><a href="https://valen-team.github.io/roller/">Docs</a> · <a href="https://arxiv.org/abs/2611.40591">Paper</a></td>
-    <td><a href="https://github.com/Valen-Team/open-skydive/releases">Download</a> · <a href="https://valen-team.github.io/open-skydive/">Docs</a></td>
+    <td><a href="https://github.com/Valen-Team/valen-skydive/releases">Download</a> · <a href="https://valen-team.github.io/valen-skydive/">Docs</a></td>
   </tr>
 </table>
 

@@ -11,14 +11,14 @@ const themes = {
     grid: '#e6eef8', text: '#142441', muted: '#526887', blue: '#205de8',
     mono: '#365990', rim: '#ffffff', winds: '#9ebff2',
     primary: '#0465ed', teal: '#1bbcff',
-    series: { total: '#205de8', Valen: '#6366f1', 'open-skydive': '#0284c7', Roller: '#00866F' },
+    series: { total: '#205de8', Valen: '#6366f1', 'valen-skydive': '#0284c7', Roller: '#00866F' },
   },
   dark: {
     paper: '#0d1729', blueWash: '#183466', edge: '#2b4163', line: '#273f65',
     grid: '#1d3254', text: '#f1f6ff', muted: '#b3c6e2', blue: '#8bbaff',
     mono: '#95baf5', rim: '#142039', winds: '#4873b4',
     primary: '#5699ff', teal: '#53d4ff',
-    series: { total: '#8bbaff', Valen: '#a5b4fc', 'open-skydive': '#53d4ff', Roller: '#34d399' },
+    series: { total: '#8bbaff', Valen: '#a5b4fc', 'valen-skydive': '#53d4ff', Roller: '#34d399' },
   },
 }
 

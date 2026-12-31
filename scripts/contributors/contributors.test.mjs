@@ -1,4 +1,4 @@
-// Adapted from Valen-Team/open-skydive for Valen Team.
+// Adapted from Valen-Team/valen-skydive for Valen Team.
 import assert from 'node:assert/strict'
 import { mkdtemp, readFile, rm } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
@@ -78,20 +78,20 @@ test('star history backfill, daily net merge, metrics and SVG rendering', async 
 
   const first = mergeStarHistory(
     null,
-    { total: 2100, Valen: 960, 'open-skydive': 840, Roller: 300 },
+    { total: 2100, Valen: 960, 'valen-skydive': 840, Roller: 300 },
     {
       total: { '2026-12-01': 900, '2026-12-21': 1800, '2026-12-27': 2060 },
       Valen: { '2026-12-01': 700, '2026-12-27': 950 },
-      'open-skydive': { '2026-12-16': 100, '2026-12-27': 810 },
+      'valen-skydive': { '2026-12-16': 100, '2026-12-27': 810 },
       Roller: { '2026-12-01': 200, '2026-12-27': 295 },
     },
-    { 'open-skydive': [{ tag: 'v0.6.7', date: '2026-12-28' }] },
+    { 'valen-skydive': [{ tag: 'v0.6.7', date: '2026-12-28' }] },
     '2026-12-28',
   )
   // Next day records actual live total even if stars decrease (unstars preserved)
   const second = mergeStarHistory(
     first,
-    { total: 2095, Valen: 958, 'open-skydive': 837, Roller: 300 },
+    { total: 2095, Valen: 958, 'valen-skydive': 837, Roller: 300 },
     {},
     first.releases,
     '2026-12-29',

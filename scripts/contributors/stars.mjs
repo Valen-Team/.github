@@ -1,4 +1,4 @@
-export const FEATURED_REPOS = ['Valen', 'open-skydive', 'Roller']
+export const FEATURED_REPOS = ['Valen', 'valen-skydive', 'Roller']
 
 export function todayUtc(now = new Date()) {
   return now.toISOString().slice(0, 10)
@@ -25,7 +25,7 @@ export function mergeStarHistory(previous, currentCounts, backfills, releases, t
   const keys = ['total', ...FEATURED_REPOS]
   const series = {}
   for (const key of keys) {
-    const prev = previous?.series?.[key]
+    const prev = previous?.series?.[key] ?? (key === 'valen-skydive' ? previous?.series?.['open-skydive'] : undefined)
     const base = prev && Object.keys(prev).length ? { ...prev } : { ...(backfills[key] ?? {}) }
     const filtered = Object.fromEntries(
       Object.entries(base)
