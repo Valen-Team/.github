@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="472" viewBox="0 0 1080 472" role="img" aria-labelledby="title desc">
-<title id="title">Valen Team · Star 趋势 (2,240)</title>
-<desc id="desc">万澜 13 个公开仓库的每日净 Star 趋势与主力项目对比。 近 30 天 +1,075 · 近 7 天日均 +29.</desc>
+<title id="title">Valen Team · Star 趋势 (2,241)</title>
+<desc id="desc">万澜 13 个公开仓库的每日净 Star 趋势与主力项目对比。 近 30 天 +1,076 · 近 7 天日均 +29.1.</desc>
 <defs>
   <radialGradient id="wash" cx=".82" cy="0" r=".82" gradientTransform="matrix(1 0 0 .83 0 0)">
     <stop stop-color="#e5f0ff"/><stop offset="1" stop-color="#fbfdff"/>
@@ -22,8 +22,8 @@
   <text x="44" y="106" font-size="44" letter-spacing="1" font-weight="750" fill="#142441">Star 趋势</text>
   <text x="45" y="140" font-size="16" font-weight="450" fill="#526887">万澜 13 个公开仓库的每日净 Star 趋势与主力项目对比。</text>
 </g>
-<text x="1036" y="103" text-anchor="end" font-family="system-ui,-apple-system,'Segoe UI',Arial,'PingFang SC','Microsoft YaHei',sans-serif" font-weight="750" font-size="72" letter-spacing="-3" fill="#205de8">2,240</text>
-<text x="1035" y="136" text-anchor="end" font-family="system-ui,-apple-system,'Segoe UI',Arial,'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" letter-spacing="0.5" font-weight="600" fill="#365990">近 30 天 +1,075 · 近 7 天日均 +29</text>
+<text x="1036" y="103" text-anchor="end" font-family="system-ui,-apple-system,'Segoe UI',Arial,'PingFang SC','Microsoft YaHei',sans-serif" font-weight="750" font-size="72" letter-spacing="-3" fill="#205de8">2,241</text>
+<text x="1035" y="136" text-anchor="end" font-family="system-ui,-apple-system,'Segoe UI',Arial,'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" letter-spacing="0.5" font-weight="600" fill="#365990">近 30 天 +1,076 · 近 7 天日均 +29.1</text>
 <path d="M45 168H1035" stroke="#d9e5f4" stroke-width="1.5"/>
   <line x1="74" y1="382" x2="1034" y2="382" stroke="#d9e5f4" stroke-width="1.5"/>
   <text x="62" y="386" text-anchor="end" font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#526887">0</text>
@@ -48,14 +48,14 @@
   <circle cx="668.6" cy="317.4" r="3.2" fill="#ffffff" stroke="#6366f1" stroke-width="1.6"><title>Valen v0.4.0 (2026-11-10)</title></circle>
   <circle cx="697.3" cy="316.9" r="3.2" fill="#ffffff" stroke="#6366f1" stroke-width="1.6"><title>Valen v0.4.1 (2026-11-14)</title></circle>
   <circle cx="704.4" cy="316.8" r="3.2" fill="#ffffff" stroke="#6366f1" stroke-width="1.6"><title>Valen v0.4.2 (2026-11-15)</title></circle>
-  <polyline fill="none" stroke="#0284c7" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" points="919.4,378.7 926.5,369.3 933.7,361.3 940.9,354.3 948,350.9 955.2,347.1 962.4,340.9 969.5,336.5 976.7,332.2 983.9,329.2 991,327.1 998.2,324.2 1005.3,322 1012.5,320 1019.7,317.9 1026.8,315.9 1034,315"/>
-  <circle cx="1034" cy="315" r="3.5" fill="#0284c7" stroke="#ffffff" stroke-width="1.5"><title>open-skydive: 901</title></circle>
-  <circle cx="955.2" cy="347.1" r="3.2" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"><title>open-skydive v0.6.3 (2026-12-20)</title></circle>
-  <circle cx="976.7" cy="332.2" r="3.2" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"><title>open-skydive v0.6.4 (2026-12-23)</title></circle>
-  <circle cx="983.9" cy="329.2" r="3.2" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"><title>open-skydive v0.6.5 (2026-12-24)</title></circle>
-  <circle cx="1005.3" cy="322" r="3.2" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"><title>open-skydive v0.6.6 (2026-12-27)</title></circle>
-  <circle cx="1012.5" cy="320" r="3.2" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"><title>open-skydive v0.6.7 (2026-12-28)</title></circle>
-  <circle cx="1026.8" cy="315.9" r="3.2" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"><title>open-skydive v0.7.0 (2026-12-30)</title></circle>
+  <polyline fill="none" stroke="#0284c7" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" points="919.4,378.7 926.5,369.3 933.7,361.3 940.9,354.3 948,350.9 955.2,347.1 962.4,340.9 969.5,336.5 976.7,332.2 983.9,329.2 991,327.1 998.2,324.2 1005.3,322 1012.5,320 1019.7,317.9 1026.8,315.9 1034,314.9"/>
+  <circle cx="1034" cy="314.9" r="3.5" fill="#0284c7" stroke="#ffffff" stroke-width="1.5"><title>valen-skydive: 902</title></circle>
+  <circle cx="955.2" cy="347.1" r="3.2" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"><title>valen-skydive v0.6.3 (2026-12-20)</title></circle>
+  <circle cx="976.7" cy="332.2" r="3.2" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"><title>valen-skydive v0.6.4 (2026-12-23)</title></circle>
+  <circle cx="983.9" cy="329.2" r="3.2" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"><title>valen-skydive v0.6.5 (2026-12-24)</title></circle>
+  <circle cx="1005.3" cy="322" r="3.2" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"><title>valen-skydive v0.6.6 (2026-12-27)</title></circle>
+  <circle cx="1012.5" cy="320" r="3.2" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"><title>valen-skydive v0.6.7 (2026-12-28)</title></circle>
+  <circle cx="1026.8" cy="315.9" r="3.2" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"><title>valen-skydive v0.7.0 (2026-12-30)</title></circle>
   <polyline fill="none" stroke="#00866F" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" points="74,381.9 88.3,381.9 181.5,381.7 210.1,381.7 217.3,381.7 224.4,381.7 231.6,381.7 238.8,381.6 245.9,381.6 253.1,381.6 260.3,381.6 274.6,381.5 288.9,381.5 296.1,381.4 324.7,381.4 331.9,381.4 339.1,381.4 346.2,381.4 353.4,381.4 360.6,381.3 367.7,381.3 374.9,381.3 382.1,381.3 389.2,381.3 396.4,381.3 403.6,381.3 410.7,381.3 417.9,381.3 425,381.3 432.2,381.3 439.4,381.3 446.5,381.3 453.7,381.3 460.9,381.3 468,381.3 475.2,381.3 482.4,381.3 489.5,381.3 496.7,381.3 503.9,381.3 511,381.3 518.2,381.3 525.3,381.3 532.5,381.3 539.7,381.3 546.8,381.3 561.2,381.3 568.3,381.3 575.5,381.3 582.7,381.3 589.8,381.3 597,381.3 604.1,381.3 611.3,381.3 618.5,381.3 625.6,381.3 632.8,381.3 640,381.3 647.1,381.3 661.5,381.3 668.6,381.3 675.8,381 683,380.3 690.1,379.5 697.3,378.6 704.4,377.9 711.6,377.5 718.8,377.1 725.9,375.5 733.1,374.3 740.3,373.7 747.4,373.1 754.6,372.7 761.8,372.1 768.9,371.6 776.1,370.9 783.3,370.4 790.4,369.2 797.6,368.8 804.7,368.1 811.9,367.7 819.1,367.2 826.2,366.8 833.4,366.2 840.6,365.6 847.7,365 854.9,364.6 862.1,364.1 869.2,363.6 876.4,362.9 883.6,362.4 890.7,361.9 897.9,361.5 905,361.2 912.2,360.7 919.4,360.5 926.5,360.5 933.7,360.3 940.9,360.3 948,360.3 955.2,360.3 962.4,360.1 969.5,360.1 976.7,360.1 983.9,360.1 991,360 998.2,359.9 1005.3,359.8 1012.5,359.8 1019.7,359.8 1026.8,359.7 1034,359.6"/>
   <circle cx="1034" cy="359.6" r="3.5" fill="#00866F" stroke="#ffffff" stroke-width="1.5"><title>Roller: 301</title></circle>
   <circle cx="711.6" cy="377.5" r="3.2" fill="#ffffff" stroke="#00866F" stroke-width="1.6"><title>Roller v0.4.0 (2026-11-16)</title></circle>
@@ -66,10 +66,10 @@
   <circle cx="983.9" cy="360.1" r="3.2" fill="#ffffff" stroke="#00866F" stroke-width="1.6"><title>Roller v0.8.1 (2026-12-24)</title></circle>
   <polygon points="74,382 74,381.9 88.3,381.9 181.5,381.7 210.1,381.5 217.3,380.9 224.4,380.6 231.6,380.5 238.8,380.3 245.9,380.1 253.1,380 260.3,379.9 274.6,379.8 288.9,379.7 296.1,379.6 324.7,378.5 331.9,374.8 339.1,369.6 346.2,363.8 353.4,359 360.6,352.6 367.7,347.8 374.9,344.1 382.1,341.5 389.2,339.4 396.4,338 403.6,336.5 410.7,334.7 417.9,332.7 425,331 432.2,329.8 439.4,328.5 446.5,327.2 453.7,326.5 460.9,325 468,323.7 475.2,322.5 482.4,321.3 489.5,320.4 496.7,319.4 503.9,318.4 511,317.9 518.2,317.6 525.3,317 532.5,316.6 539.7,316.2 546.8,316.2 561.2,316 568.3,315.8 575.5,315.6 582.7,315.3 589.8,315 597,314.8 604.1,314.7 611.3,314.5 618.5,314.4 625.6,314.3 632.8,314.2 640,314.1 647.1,313.9 661.5,313.7 668.6,313.4 675.8,313 683,312 690.1,311 697.3,310.1 704.4,309.4 711.6,308.7 718.8,308 725.9,306 733.1,304.4 740.3,303.5 747.4,302.8 754.6,302.4 761.8,301.7 768.9,301.1 776.1,300.3 783.3,299.7 790.4,298.4 797.6,297.9 804.7,297.1 811.9,296.7 819.1,295.3 826.2,294.8 833.4,293.5 840.6,292.7 847.7,292.2 854.9,291.7 862.1,291.2 869.2,290.4 876.4,289.3 883.6,288.5 890.7,287.9 897.9,287.4 905,287.1 912.2,286.4 919.4,282.5 926.5,272.9 933.7,264.6 940.9,257.3 948,253.7 955.2,249.6 962.4,242.6 969.5,238 976.7,233.6 983.9,230.4 991,228.1 998.2,225.1 1005.3,222.7 1012.5,220.5 1019.7,218.5 1026.8,216.4 1034,215.3 1034,382" fill="url(#totalArea)"/>
   <polyline fill="none" stroke="#205de8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" points="74,381.9 88.3,381.9 181.5,381.7 210.1,381.5 217.3,380.9 224.4,380.6 231.6,380.5 238.8,380.3 245.9,380.1 253.1,380 260.3,379.9 274.6,379.8 288.9,379.7 296.1,379.6 324.7,378.5 331.9,374.8 339.1,369.6 346.2,363.8 353.4,359 360.6,352.6 367.7,347.8 374.9,344.1 382.1,341.5 389.2,339.4 396.4,338 403.6,336.5 410.7,334.7 417.9,332.7 425,331 432.2,329.8 439.4,328.5 446.5,327.2 453.7,326.5 460.9,325 468,323.7 475.2,322.5 482.4,321.3 489.5,320.4 496.7,319.4 503.9,318.4 511,317.9 518.2,317.6 525.3,317 532.5,316.6 539.7,316.2 546.8,316.2 561.2,316 568.3,315.8 575.5,315.6 582.7,315.3 589.8,315 597,314.8 604.1,314.7 611.3,314.5 618.5,314.4 625.6,314.3 632.8,314.2 640,314.1 647.1,313.9 661.5,313.7 668.6,313.4 675.8,313 683,312 690.1,311 697.3,310.1 704.4,309.4 711.6,308.7 718.8,308 725.9,306 733.1,304.4 740.3,303.5 747.4,302.8 754.6,302.4 761.8,301.7 768.9,301.1 776.1,300.3 783.3,299.7 790.4,298.4 797.6,297.9 804.7,297.1 811.9,296.7 819.1,295.3 826.2,294.8 833.4,293.5 840.6,292.7 847.7,292.2 854.9,291.7 862.1,291.2 869.2,290.4 876.4,289.3 883.6,288.5 890.7,287.9 897.9,287.4 905,287.1 912.2,286.4 919.4,282.5 926.5,272.9 933.7,264.6 940.9,257.3 948,253.7 955.2,249.6 962.4,242.6 969.5,238 976.7,233.6 983.9,230.4 991,228.1 998.2,225.1 1005.3,222.7 1012.5,220.5 1019.7,218.5 1026.8,216.4 1034,215.3"/>
-  <circle cx="1034" cy="215.3" r="4.5" fill="#205de8" stroke="#ffffff" stroke-width="1.5"><title>total: 2,240</title></circle>
+  <circle cx="1034" cy="215.3" r="4.5" fill="#205de8" stroke="#ffffff" stroke-width="1.5"><title>total: 2,241</title></circle>
   <g transform="translate(46 436)">
     <circle cx="6" cy="-4" r="5" fill="#205de8"/>
-    <text x="18" y="0" font-family="system-ui,-apple-system,'Segoe UI',Arial,'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#142441">总计 <tspan font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-weight="500" fill="#526887">2,240</tspan></text>
+    <text x="18" y="0" font-family="system-ui,-apple-system,'Segoe UI',Arial,'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#142441">总计 <tspan font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-weight="500" fill="#526887">2,241</tspan></text>
   </g>
   <g transform="translate(188 436)">
     <circle cx="6" cy="-4" r="5" fill="#6366f1"/>
@@ -77,9 +77,9 @@
   </g>
   <g transform="translate(340 436)">
     <circle cx="6" cy="-4" r="5" fill="#0284c7"/>
-    <text x="18" y="0" font-family="system-ui,-apple-system,'Segoe UI',Arial,'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#142441">open-skydive <tspan font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-weight="500" fill="#526887">901</tspan></text>
+    <text x="18" y="0" font-family="system-ui,-apple-system,'Segoe UI',Arial,'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#142441">valen-skydive <tspan font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-weight="500" fill="#526887">902</tspan></text>
   </g>
-  <g transform="translate(562 436)">
+  <g transform="translate(572 436)">
     <circle cx="6" cy="-4" r="5" fill="#00866F"/>
     <text x="18" y="0" font-family="system-ui,-apple-system,'Segoe UI',Arial,'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#142441">Roller <tspan font-family="ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-weight="500" fill="#526887">301</tspan></text>
   </g>
