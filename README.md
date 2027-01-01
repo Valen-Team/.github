@@ -7,4 +7,4 @@ An open-source organization bringing together fast decision models, recursive se
 - [English profile](profile/README.md)
 - [中文主页](profile/README_zh-CN.md)
 
-[Website](https://valen-team.github.io/) · [Documentation](https://valen-team.github.io/docs/) · [Hugging Face](https://huggingface.co/Valen-Team)
+[Website](https://valen-team.github.io/valen/) · [Documentation](https://valen-team.github.io/valen/docs/) · [Hugging Face](https://huggingface.co/Valen-Team)

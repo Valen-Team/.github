@@ -8,28 +8,22 @@ Welcome! This guide applies to both human contributors and coding agents across 
 
 | Area | Repository |
 | :--- | :--- |
-| Valen-Decision models, training, serving & inference | [Valen-Team/Valen](https://github.com/Valen-Team/Valen/issues) |
+| Valen-Decision models, training, inference, guides & Cookbook | [Valen-Team/Valen](https://github.com/Valen-Team/Valen/issues) |
 | Valen Skydive desktop agent | [Valen-Team/valen-skydive](https://github.com/Valen-Team/valen-skydive/issues) |
 | Roller agent trajectory collection & benchmark grading | [Valen-Team/Roller](https://github.com/Valen-Team/Roller/issues) |
 | JevalKit decision model evaluation & leaderboard | [Valen-Team/JevalKit](https://github.com/Valen-Team/JevalKit/issues) |
 | Client SDKs (Python / JS & TS / C++) | [valen-sdk-python](https://github.com/Valen-Team/valen-sdk-python/issues) · [valen-sdk-js](https://github.com/Valen-Team/valen-sdk-js/issues) · [valen-sdk-cpp](https://github.com/Valen-Team/valen-sdk-cpp/issues) |
 | Workflow integrations & coding agent skills | [valen-integrations](https://github.com/Valen-Team/valen-integrations/issues) · [skills](https://github.com/Valen-Team/skills/issues) |
 | Awesome-RSI curated research list | [Valen-Team/Awesome-RSI](https://github.com/Valen-Team/Awesome-RSI/issues) |
-| Website, bilingual docs, blogs & cookbook | [Valen-Team/valen-team.github.io](https://github.com/Valen-Team/valen-team.github.io/issues) |
+| Website, blogs and downloadable examples | [Valen-Team/valen-team.github.io](https://github.com/Valen-Team/valen-team.github.io/issues) |
 
-If a repository has its own `CONTRIBUTING.md`, follow its build and test commands in addition to this guide.
+For product guides, open an issue in the product repository. The website repository owns the layout and downloadable examples.
 
 ## Ways to contribute
 
-- **Report a bug or share an independent reproduction:** Open an issue using the repository form with versions, minimal steps, and redacted logs. Independent evaluations and reproductions are especially valuable.
-- **Suggest a feature or integration:** Describe the problem, expected outcome, and relevant constraints. For larger changes, open an issue to align on scope before writing code.
-- **Submit a pull request:**
-  1. Fork the repository and branch from `main`.
-  2. Keep changes focused, minimal, and consistent with existing code style.
-  3. Add or update tests where behavior changes, and keep English and Chinese docs in sync when changing shared user-facing documentation.
-  4. Run the repository's local checks before opening the PR, and report what you actually verified (plus any platforms or environments you could not test).
-
-Coding agents should follow the same workflow, respect repository instructions where present, and never include credentials, private data, model weights, or generated build artifacts.
+- **Feedback.** Tell us what you tried and what you expected. Ideas and independent reproductions are welcome. Use the repository’s bug form for reproducible failures. If you share logs or examples, redact private data.
+- **Pull requests.** Follow the target repository’s contribution guide. For [Valen](https://github.com/Valen-Team/Valen/blob/main/CONTRIBUTING.md), [Roller](https://github.com/Valen-Team/Roller/blob/main/CONTRIBUTING.md) and [Valen Skydive](https://github.com/Valen-Team/valen-skydive/blob/main/CONTRIBUTING.md), wait for a maintainer to approve and assign you the issue. See each guide for exceptions.
+- **Verification.** Branch from the latest `main`, keep the change focused, test behavior changes and update shared docs in both languages. Run local checks and report any gaps. Keep secrets, private data, weights and build outputs out of commits.
 
 ## Community & security
 
@@ -49,28 +43,22 @@ Contributions are made under each repository's license (Apache 2.0 unless noted 
 
 | 方向 | 仓库 |
 | :--- | :--- |
-| Valen-Decision 模型、训练、推理与部署 | [Valen-Team/Valen](https://github.com/Valen-Team/Valen/issues) |
+| Valen-Decision 模型、训练、推理部署、文档与 Cookbook | [Valen-Team/Valen](https://github.com/Valen-Team/Valen/issues) |
 | Valen Skydive 桌面智能体 | [Valen-Team/valen-skydive](https://github.com/Valen-Team/valen-skydive/issues) |
 | Roller Agent 轨迹采集与基准评分 | [Valen-Team/Roller](https://github.com/Valen-Team/Roller/issues) |
 | JevalKit 决策模型评测与排行榜 | [Valen-Team/JevalKit](https://github.com/Valen-Team/JevalKit/issues) |
 | 客户端 SDK（Python / JS & TS / C++） | [valen-sdk-python](https://github.com/Valen-Team/valen-sdk-python/issues) · [valen-sdk-js](https://github.com/Valen-Team/valen-sdk-js/issues) · [valen-sdk-cpp](https://github.com/Valen-Team/valen-sdk-cpp/issues) |
 | 工作流集成与 Agent Skills | [valen-integrations](https://github.com/Valen-Team/valen-integrations/issues) · [skills](https://github.com/Valen-Team/skills/issues) |
 | Awesome-RSI 研究合集 | [Valen-Team/Awesome-RSI](https://github.com/Valen-Team/Awesome-RSI/issues) |
-| 官网、中英文文档、博客与 Cookbook | [Valen-Team/valen-team.github.io](https://github.com/Valen-Team/valen-team.github.io/issues) |
+| 官网、博客与可下载示例 | [Valen-Team/valen-team.github.io](https://github.com/Valen-Team/valen-team.github.io/issues) |
 
-若具体仓库包含自己的 `CONTRIBUTING.md`，请同时遵循其本地构建与测试命令。
+产品文档请在对应产品仓库反馈。页面布局和可下载示例由官网仓库维护。
 
 ### 参与方式
 
-- **反馈问题或分享独立复现：** 使用对应仓库的 Issue 模板提交版本、最小复现步骤与脱敏日志；欢迎提交模型/基准的独立复现结果。
-- **提出功能建议：** 说明使用场景、卡点和预期结果；涉及较大架构变动时，建议先开 Issue 对齐方案再写代码。
-- **提交 Pull Request：**
-  1. Fork 仓库并从最新 `main` 拉出分支。
-  2. 改动聚焦单一目标，保持代码简洁并与现有风格一致。
-  3. 行为变化请补充或更新测试；涉及公开文档时同步维护中英文。
-  4. 提交前运行对应仓库的本地检查，并在 PR 中如实说明已验证项与未覆盖的环境/平台。
-
-Coding Agent 请遵守相同流程，提交中严禁包含密钥、私密数据、模型权重或构建产物。
+- **反馈。** 简述尝试和预期即可，也欢迎建议和独立复现结果。可复现的故障请用仓库的缺陷表单。如附日志或示例，请先脱敏。
+- **提交 PR。** 遵循目标仓库的贡献指南。[Valen](https://github.com/Valen-Team/Valen/blob/main/CONTRIBUTING.md)、[Roller](https://github.com/Valen-Team/Roller/blob/main/CONTRIBUTING.md) 和 [Valen Skydive](https://github.com/Valen-Team/valen-skydive/blob/main/CONTRIBUTING.md) 请先等维护者批准 Issue 并分配给你，例外见各仓指南。
+- **验证。** 从最新 `main` 建分支，一次只改一个目标。行为变化补测试，共用文档同步中英文。运行本地检查，说明结果和未覆盖项，勿提交密钥、私密数据、模型权重或构建产物。
 
 ### 社区与安全
 

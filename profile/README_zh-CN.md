@@ -12,11 +12,10 @@
 </p>
 
 <p align="center">
-  <a href="https://valen-team.github.io/zh-Hans/">网站</a> ·
+  <a href="https://valen-team.github.io/zh-Hans/valen/">网站</a> ·
   <a href="https://huggingface.co/spaces/Valen-Team/Valen-API">在线体验</a> ·
-  <a href="https://valen-team.github.io/zh-Hans/docs/">文档</a> ·
-  <a href="https://valen-team.github.io/zh-Hans/blogs/">技术博客</a> ·
-  <a href="https://valen-team.github.io/zh-Hans/news/">动态</a> ·
+  <a href="https://valen-team.github.io/zh-Hans/valen/docs/">文档</a> ·
+  <a href="https://valen-team.github.io/zh-Hans/blog/">技术博客</a> ·
   <a href="https://valen-team.github.io/zh-Hans/release/">发布</a> ·
   <a href="https://huggingface.co/Valen-Team">Hugging Face</a> ·
   <a href="https://huggingface.co/spaces/Valen-Team/JevalKit-Leaderboard">排行榜</a>
@@ -54,8 +53,8 @@
   </tr>
   <tr>
     <td><a href="https://huggingface.co/spaces/Valen-Team/Valen-API">体验</a> · <a href="https://huggingface.co/collections/Valen-Team/valen-decision-15">模型</a> · <a href="https://arxiv.org/abs/2612.19976">论文</a></td>
-    <td><a href="https://valen-team.github.io/zh-Hans/roller/">文档</a> · <a href="https://arxiv.org/abs/2611.40591">论文</a></td>
-    <td><a href="https://github.com/Valen-Team/valen-skydive/releases">下载</a> · <a href="https://valen-team.github.io/zh-Hans/valen-skydive/">文档</a></td>
+    <td><a href="https://valen-team.github.io/zh-Hans/roller/docs/">文档</a> · <a href="https://arxiv.org/abs/2611.40591">论文</a></td>
+    <td><a href="https://github.com/Valen-Team/valen-skydive/releases">下载</a> · <a href="https://valen-team.github.io/zh-Hans/skydive/docs/">文档</a></td>
   </tr>
 </table>
 
@@ -63,7 +62,7 @@
 
 **Valen** 得名于提出红皇后假说的进化生物学家 **Leigh Van Valen**：周围的物种不断进化，生物也必须持续适应。中文名**万澜**（*Wàn Lán*）寓意万千波澜，标志中波浪形的 **V** 由此而来。
 
-欢迎在任意仓库提交 Issue 或 Pull Request。
+欢迎用中文或英文反馈。[找到对应仓库](https://github.com/Valen-Team/.github/blob/main/CONTRIBUTING.md#简体中文)，提交 PR 前请先看该仓库的贡献指南。
 
 <a id="contributors"></a>
 <a href="https://github.com/Valen-Team/.github/tree/contributor-cards">

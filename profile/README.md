@@ -12,11 +12,10 @@
 </p>
 
 <p align="center">
-  <a href="https://valen-team.github.io/">Website</a> ·
+  <a href="https://valen-team.github.io/valen/">Website</a> ·
   <a href="https://huggingface.co/spaces/Valen-Team/Valen-API">Playground</a> ·
-  <a href="https://valen-team.github.io/docs/">Documentation</a> ·
-  <a href="https://valen-team.github.io/blogs/">Blogs</a> ·
-  <a href="https://valen-team.github.io/news/">News</a> ·
+  <a href="https://valen-team.github.io/valen/docs/">Documentation</a> ·
+  <a href="https://valen-team.github.io/blog/">Blogs</a> ·
   <a href="https://valen-team.github.io/release/">Releases</a> ·
   <a href="https://huggingface.co/Valen-Team">Hugging Face</a> ·
   <a href="https://huggingface.co/spaces/Valen-Team/JevalKit-Leaderboard">Leaderboard</a>
@@ -54,8 +53,8 @@
   </tr>
   <tr>
     <td><a href="https://huggingface.co/spaces/Valen-Team/Valen-API">Try it</a> · <a href="https://huggingface.co/collections/Valen-Team/valen-decision-15">Models</a> · <a href="https://arxiv.org/abs/2612.19976">Paper</a></td>
-    <td><a href="https://valen-team.github.io/roller/">Docs</a> · <a href="https://arxiv.org/abs/2611.40591">Paper</a></td>
-    <td><a href="https://github.com/Valen-Team/valen-skydive/releases">Download</a> · <a href="https://valen-team.github.io/valen-skydive/">Docs</a></td>
+    <td><a href="https://valen-team.github.io/roller/docs/">Docs</a> · <a href="https://arxiv.org/abs/2611.40591">Paper</a></td>
+    <td><a href="https://github.com/Valen-Team/valen-skydive/releases">Download</a> · <a href="https://valen-team.github.io/skydive/docs/">Docs</a></td>
   </tr>
 </table>
 
@@ -63,7 +62,7 @@
 
 Valen is named after evolutionary biologist **Leigh Van Valen**, who proposed the Red Queen hypothesis: keep adapting while everything around you evolves. Our Chinese name **万澜** (*Wàn Lán*) means countless waves, the wave-shaped **V** in our logo.
 
-Contributions are welcome: open an issue or a pull request in any repository.
+Feedback is welcome in English or Chinese. [Find the right repository](https://github.com/Valen-Team/.github/blob/main/CONTRIBUTING.md) and check its contribution guide before opening a PR.
 
 <a id="contributors"></a>
 <a href="https://github.com/Valen-Team/.github/tree/contributor-cards">
