@@ -1,8 +1,8 @@
 # [Valen Team](https://github.com/Valen-Team) · Contributors & Star History
 
-100 contributors (79 code/PR/credits, 21 issue/reproduction feedback) across 13 public repositories. Each GitHub account appears once.
+101 contributors (79 code/PR/credits, 22 issue/reproduction feedback) across 13 public repositories. Each GitHub account appears once.
 
-13 个公开仓库共有 100 位贡献者（其中 79 位代码/PR/署名贡献者，21 位有效 Issue/复现反馈贡献者），每个账号只计一次。
+13 个公开仓库共有 101 位贡献者（其中 79 位代码/PR/署名贡献者，22 位有效 Issue/复现反馈贡献者），每个账号只计一次。
 
 ## Star History
 
@@ -111,6 +111,7 @@
 | [@randydl](https://github.com/randydl) | Community | [Valen](https://github.com/Valen-Team/Valen) |
 | [@seasoncool](https://github.com/seasoncool) | Community | [Valen-Skydive](https://github.com/Valen-Team/Valen-Skydive) |
 | [@Silakge](https://github.com/Silakge) | Community | [Valen-Skydive](https://github.com/Valen-Team/Valen-Skydive) |
+| [@starry-sky-domain](https://github.com/starry-sky-domain) | Community | [Valen-Skydive](https://github.com/Valen-Team/Valen-Skydive) |
 | [@thaichi](https://github.com/thaichi) | Community | [Valen-Skydive](https://github.com/Valen-Team/Valen-Skydive) |
 | [@vidit19sharma](https://github.com/vidit19sharma) | Community | [Roller](https://github.com/Valen-Team/Roller) |
 | [@wangchx67](https://github.com/wangchx67) | Community | [Valen](https://github.com/Valen-Team/Valen) |
